@@ -1,5 +1,9 @@
 wid,org,date,type,venue,doi,title,relevant,experimental,found
+W7104286895,meta,2026-11-19,article,Proceedings of the ACM on Networking,https://doi.org/10.1145/3856978,"Too Many Reports, Too Few Handovers: A Large-Scale Study of Configuration Inefficiencies in Operational 5G Networks",0,0,2026-11-23
+W7236046297,lila-sciences,2026-11-17,preprint,arXiv (Cornell University),https://doi.org/10.48550/arxiv.2611.22098,"Every Measurement, Every Direction, All at Once: Multimodal Flow Matching for Molecules and Spectra",0,0,2026-11-23
+W7236068052,altrove,2026-11-17,preprint,arXiv (Cornell University),https://doi.org/10.48550/arxiv.2611.22623,What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses,1,1,2026-11-23
 W7233862067,lila-sciences,2026-11-16,preprint,bioRxiv (Cold Spring Harbor Laboratory),https://doi.org/10.64898/2026.11.14.766251,Learning gene co-regulation across cells with Multicellular Transformer,0,0,2026-11-19
+W7235058060,altrove,2026-11-16,preprint,arXiv (Cornell University),https://doi.org/10.48550/arxiv.2611.21116,Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale,1,0,2026-11-23
 W7159679186,lila-sciences,2026-11-14,article,Computational Materials Science,https://doi.org/10.1016/j.commatsci.2026.115242,AutoREC: A reinforcement learning platform for equivalent circuit model generation,1,1,2026-11-19
 W7225854329,ses-ai,2026-11-12,preprint,ChemRxiv,https://doi.org/10.26434/chemrxiv.15012074/v2,Generative molecular dynamics of Li-ion electrolytes conditioned on force-field energy and force,1,0,2026-11-19
 W4415277267,microsoft,2026-11-09,article,Nature Communications,https://doi.org/10.1038/s41467-026-78736-x,SimPoly: Simulation of polymers with machine learning force fields derived from first principles,1,0,2026-11-19
