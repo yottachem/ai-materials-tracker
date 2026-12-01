@@ -1,4 +1,13 @@
 wid,org,date,type,venue,doi,title,relevant,experimental,found
+W7109210909,entalpic,2026-11-28,article,npj Computational Materials,https://doi.org/10.1038/s41524-026-02342-0,LeMat-GenBench: a unified evaluation framework for crystal generative models,1,0,2026-12-01
+W7240554851,microsoft,2026-11-27,article,Advanced Materials,https://doi.org/10.1002/adma.75804,AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting,1,0,2026-12-01
+W7240106649,ses-ai,2026-11-26,article,Angewandte Chemie,https://doi.org/10.1002/ange.7301001,An Expandable Library of Solid Polymer Electrolytes for Lithium‐Metal Batteries,0,0,2026-12-01
+W7240046161,ses-ai,2026-11-26,article,Angewandte Chemie International Edition,https://doi.org/10.1002/anie.7301001,An Expandable Library of Solid Polymer Electrolytes for Lithium‐Metal Batteries,0,0,2026-12-01
+W7239383536,lila-sciences,2026-11-24,article,Zenodo (CERN European Organization for Nuclear Research),https://doi.org/10.5281/zenodo.24506894,BioFAIR Technical Platform Functional Specification,0,0,2026-12-01
+W7238883926,lila-sciences,2026-11-23,article,European Journal of Epidemiology,https://doi.org/10.1007/s10654-026-01489-w,"AI and epidemiology: abundant analyses, scarce evidence",0,0,2026-12-01
+W7239441614,altrove,2026-11-23,preprint,arXiv,https://doi.org/10.48550/arxiv.2611.30066,Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery,1,0,2026-12-01
+W7239396870,altrove,2026-11-23,preprint,arXiv,https://doi.org/10.48550/arxiv.2611.30070,Stable but Hidden: Identifiability and Experimental Design under Missing Compositional Support,1,0,2026-12-01
+W7239445176,lila-sciences,2026-11-22,preprint,arXiv,https://doi.org/10.48550/arxiv.2611.29132,DeepDOSReasoner: Physics-Grounded Reasoning for Density-of-States Prediction and Materials Discovery,1,0,2026-12-01
 W7104286895,meta,2026-11-19,article,Proceedings of the ACM on Networking,https://doi.org/10.1145/3856978,"Too Many Reports, Too Few Handovers: A Large-Scale Study of Configuration Inefficiencies in Operational 5G Networks",0,0,2026-11-23
 W7236046297,lila-sciences,2026-11-17,preprint,arXiv (Cornell University),https://doi.org/10.48550/arxiv.2611.22098,"Every Measurement, Every Direction, All at Once: Multimodal Flow Matching for Molecules and Spectra",0,0,2026-11-23
 W7236068052,altrove,2026-11-17,preprint,arXiv (Cornell University),https://doi.org/10.48550/arxiv.2611.22623,What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses,1,1,2026-11-23
